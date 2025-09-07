@@ -1,0 +1,74 @@
+@prefix rr: <http://www.w3.org/ns/r2rml#> .
+@prefix ex: <http://example.com/ns#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+# Machine Table Mapping
+<#MachineMapping>
+    rr:logicalTable [ rr:tableName "Machine" ];
+    rr:subjectMap [
+        rr:template "http://example.com/machine/{MachineID}";
+        rr:class ex:Machine;
+    ];
+    rr:predicateObjectMap [
+        rr:predicate ex:machineID;
+        rr:objectMap [ rr:column "MachineID" ];
+    ];
+    rr:predicateObjectMap [
+        rr:predicate ex:type;
+        rr:objectMap [ rr:column "Type" ];
+    ];
+    rr:predicateObjectMap [
+        rr:predicate ex:location;
+        rr:objectMap [ rr:column "Location" ];
+    ];
+    rr:predicateObjectMap [
+        rr:predicate ex:installDate;
+        rr:objectMap [ 
+            rr:column "InstallDate";
+            rr:datatype xsd:date;
+        ];
+    ].
+
+# Production Table Mapping
+<#ProductionMapping>
+    rr:logicalTable [ rr:tableName "Production" ];
+    rr:subjectMap [
+        rr:template "http://example.com/production/{ProductionID}";
+        rr:class ex:ProductionRecord;
+    ];
+    rr:predicateObjectMap [
+        rr:predicate ex:productionID;
+        rr:objectMap [ 
+            rr:column "ProductionID";
+            rr:datatype xsd:integer;
+        ];
+    ];
+    rr:predicateObjectMap [
+        rr:predicate ex:machine;
+        rr:objectMap [ 
+            rr:template "http://example.com/machine/{MachineID}";
+            rr:termType rr:IRI;
+        ];
+    ];
+    rr:predicateObjectMap [
+        rr:predicate ex:timestamp;
+        rr:objectMap [ 
+            rr:column "Timestamp";
+            rr:datatype xsd:dateTime;
+        ];
+    ];
+    rr:predicateObjectMap [
+        rr:predicate ex:outputQuantity;
+        rr:objectMap [ 
+            rr:column "Output_Quantity";
+            rr:datatype xsd:integer;
+        ];
+    ];
+    rr:predicateObjectMap [
+        rr:predicate ex:qualityScore;
+        rr:objectMap [ 
+            rr:column "Quality_Score";
+            rr:datatype xsd:decimal;
+        ];
+    ].

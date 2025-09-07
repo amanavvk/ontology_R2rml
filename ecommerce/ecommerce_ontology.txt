@@ -1,0 +1,55 @@
+ E-commerce Ontology Documentation
+
+IRI Choice Explanation
+
+The base IRI `http://www.semanticweb.org/ecommerce/ontology#` was chosen because:
+
+1. It follows standard semantic web naming conventions
+2. It's descriptive of the domain (ecommerce)
+3. It's scalable and persistent 
+
+Ontology Structure
+
+ Main Classes
+
+- Product: Represents individual products
+- Category: Represents product categories (hierarchical)
+- Inventory: Manages stock information
+- Price: Handles pricing information
+- Recommendation: Supports product recommendations
+
+Key Properties
+
+Object Properties
+
+- hasCategory: Links products to categories
+- hasInventory: Links products to inventory data
+- hasPrice: Links products to price information
+- relatedProduct: Links related products
+- recommendedWith: Links products for recommendations
+
+Data Properties
+
+- productName: Name of the product
+- productDescription: Description of the product
+- stockLevel: Current inventory level
+- priceAmount: Price value
+- currency: Price currency
+- sku: Stock Keeping Unit
+- weight: Product weight
+
+Best Practices Followed
+
+1. Reuse of existing ontologies:
+   - Schema.org concepts
+   - GoodRelations for e-commerce
+2. Clear hierarchy structure
+3. Meaningful property names
+4. Proper domain and range definitions
+5. Support for scalability through modular design
+
+Usage
+
+1.ecommerce_ontology.py to generate the OWL file
+2.sparql_queries.py for example queries
+3. The ontology can be extended with additional classes and properties as needed

@@ -1,0 +1,71 @@
+@prefix ex: <http://example.com/ns#> .
+@prefix ns1: <http://example.com/iot#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<http://example.com/iot/reading/M001_2025-09-06T16:42:11.125344> a ns1:SensorReading ;
+    ns1:machine <http://example.com/machine/M001> ;
+    ns1:powerConsumption 2.8e+00 ;
+    ns1:temperature 4.55e+01 ;
+    ns1:timestamp "2025-09-06T16:42:11.125344"^^xsd:dateTime ;
+    ns1:vibration 1.5e-01 .
+
+<http://example.com/iot/reading/M002_2025-09-06T16:42:11.125344> a ns1:SensorReading ;
+    ns1:machine <http://example.com/machine/M002> ;
+    ns1:powerConsumption 3.1e+00 ;
+    ns1:temperature 5.23e+01 ;
+    ns1:timestamp "2025-09-06T16:42:11.125344"^^xsd:dateTime ;
+    ns1:vibration 2.2e-01 .
+
+<http://example.com/iot/reading/M003_2025-09-06T16:42:11.125344> a ns1:SensorReading ;
+    ns1:machine <http://example.com/machine/M003> ;
+    ns1:powerConsumption 1.9e+00 ;
+    ns1:temperature 3.98e+01 ;
+    ns1:timestamp "2025-09-06T16:42:11.125344"^^xsd:dateTime ;
+    ns1:vibration 8e-02 .
+
+<http://example.com/production/1> a ex:ProductionRecord ;
+    ex:machine <http://example.com/machine/M001> ;
+    ex:outputQuantity 100 ;
+    ex:productionID 1 ;
+    ex:qualityScore 98.5 ;
+    ex:timestamp "2023-09-06T10:30:00"^^xsd:dateTime .
+
+<http://example.com/production/2> a ex:ProductionRecord ;
+    ex:machine <http://example.com/machine/M001> ;
+    ex:outputQuantity 95 ;
+    ex:productionID 2 ;
+    ex:qualityScore 97.8 ;
+    ex:timestamp "2023-09-06T11:30:00"^^xsd:dateTime .
+
+<http://example.com/production/3> a ex:ProductionRecord ;
+    ex:machine <http://example.com/machine/M002> ;
+    ex:outputQuantity 80 ;
+    ex:productionID 3 ;
+    ex:qualityScore 99.1 ;
+    ex:timestamp "2023-09-06T10:45:00"^^xsd:dateTime .
+
+<http://example.com/production/4> a ex:ProductionRecord ;
+    ex:machine <http://example.com/machine/M003> ;
+    ex:outputQuantity 120 ;
+    ex:productionID 4 ;
+    ex:qualityScore 96.5 ;
+    ex:timestamp "2023-09-06T12:00:00"^^xsd:dateTime .
+
+<http://example.com/machine/M002> a ex:Machine ;
+    ex:installDate "2023-02-20"^^xsd:date ;
+    ex:location "Building B" ;
+    ex:machineID "M002" ;
+    ex:type "Lathe" .
+
+<http://example.com/machine/M003> a ex:Machine ;
+    ex:installDate "2023-03-10"^^xsd:date ;
+    ex:location "Building A" ;
+    ex:machineID "M003" ;
+    ex:type "Robot Arm" .
+
+<http://example.com/machine/M001> a ex:Machine ;
+    ex:installDate "2023-01-15"^^xsd:date ;
+    ex:location "Building A" ;
+    ex:machineID "M001" ;
+    ex:type "CNC Mill" .
+

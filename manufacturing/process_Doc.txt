@@ -1,0 +1,80 @@
+
+R2RML Case Study: Manufacturing Database Integration with IoT Systems
+
+Problem Overview
+
+Legacy System: A relational database with historical manufacturing data.
+Challenge: Bridging the gap between structured relational data and real-time IoT sensor data.
+
+Process Breakdown
+
+Database Structure
+
+I began by reviewing the database schema, which included two tables:
+
+ Machine Table: Contains details of machines (MachineID, Type, Location).
+ Production Table: Holds production data (ProductionID, MachineID, Output, Quality).
+
+
+R2RML Mapping Approach
+
+1. Entity Identification:
+   I identified "Machine" as a core entity and "ProductionRecord" as an event entity.
+
+2. URI Design:
+   I used consistent, meaningful URIs for each entity:
+   `http://example.com/machine/{MachineID}`
+
+3. Mapping Implementation:
+
+    Machine Table: Mapped columns to RDF predicates (e.g., `MachineID` → `ex:machineID`).
+    Production Table: Linked the machine reference to URI and mapped the timestamp to `xsd:dateTime`.
+
+
+IoT Data Integration
+
+ Created an `iot:SensorReading` class for IoT data.
+ Linked IoT sensor data to the same machine URIs for consistency.
+
+
+Mapped SQL Types to XSD Types
+
+ `VARCHAR` → `xsd:string`
+ `INT` → `xsd:integer`
+ `DECIMAL` → `xsd:decimal`
+ `DATE` → `xsd:date`
+ `DATETIME` → `xsd:dateTime`
+
+Validation and Testing
+
+ Validated schema consistency and relationship integrity.
+  Verified triple count, URI pattern consistency, and datatype preservation.
+  Ensured IoT sensor data was cross-referenced correctly with machine data.
+
+
+Analytics: Enabled performance correlations and real-time quality monitoring.
+
+Challenges and Solutions
+
+ Solved datatype mismatch by using proper XSD mappings.
+ Used URI templates to maintain relationships between entities.
+ Linked IoT sensor data to machine URIs for consistent references.
+
+Best Practices
+
+Designed consistent URI patterns for all entities and relationships.
+ Maintained namespace separation for manufacturing and IoT data.
+ Ensured data type preservation to maintain integrity of the original data.
+
+ R2RML Mappings (`manufacturing_mapping.ttl`)
+Implementation Scripts
+
+`simplified_test.py`: Database creation and initial setup.
+`iot_integration.py`: IoT system integration.
+`query_rdf_data.py`: Example SPARQL queries.
+`validate_implementation.py`: Validation suite.
+
+Output Files
+
+`output.ttl`: Base manufacturing data.
+`manufacturing_with_iot.ttl`: Integrated IoT data.

@@ -1,0 +1,69 @@
+@prefix ex: <http://example.com/ns#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+# Machine M001
+<http://example.com/machine/M001>
+    a ex:Machine ;
+    ex:machineID "M001" ;
+    ex:type "CNC Mill" ;
+    ex:location "Building A" ;
+    ex:installDate "2023-01-15"^^xsd:date .
+        
+
+# Machine M002
+<http://example.com/machine/M002>
+    a ex:Machine ;
+    ex:machineID "M002" ;
+    ex:type "Lathe" ;
+    ex:location "Building B" ;
+    ex:installDate "2023-02-20"^^xsd:date .
+        
+
+# Machine M003
+<http://example.com/machine/M003>
+    a ex:Machine ;
+    ex:machineID "M003" ;
+    ex:type "Robot Arm" ;
+    ex:location "Building A" ;
+    ex:installDate "2023-03-10"^^xsd:date .
+        
+
+# Production Record 1
+<http://example.com/production/1>
+    a ex:ProductionRecord ;
+    ex:productionID 1 ;
+    ex:machine <http://example.com/machine/M001> ;
+    ex:timestamp "2023-09-06T10:30:00"^^xsd:dateTime ;
+    ex:outputQuantity 100 ;
+    ex:qualityScore 98.5 .
+        
+
+# Production Record 2
+<http://example.com/production/2>
+    a ex:ProductionRecord ;
+    ex:productionID 2 ;
+    ex:machine <http://example.com/machine/M001> ;
+    ex:timestamp "2023-09-06T11:30:00"^^xsd:dateTime ;
+    ex:outputQuantity 95 ;
+    ex:qualityScore 97.8 .
+        
+
+# Production Record 3
+<http://example.com/production/3>
+    a ex:ProductionRecord ;
+    ex:productionID 3 ;
+    ex:machine <http://example.com/machine/M002> ;
+    ex:timestamp "2023-09-06T10:45:00"^^xsd:dateTime ;
+    ex:outputQuantity 80 ;
+    ex:qualityScore 99.1 .
+        
+
+# Production Record 4
+<http://example.com/production/4>
+    a ex:ProductionRecord ;
+    ex:productionID 4 ;
+    ex:machine <http://example.com/machine/M003> ;
+    ex:timestamp "2023-09-06T12:00:00"^^xsd:dateTime ;
+    ex:outputQuantity 120 ;
+    ex:qualityScore 96.5 .
+        

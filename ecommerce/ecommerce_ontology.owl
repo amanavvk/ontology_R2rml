@@ -1,0 +1,120 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rdf:RDF
+   xmlns:eco="http://www.semanticweb.org/ecommerce/ontology#"
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+>
+  <rdf:Description rdf:about="http://www.semanticweb.org/ecommerce/ontology#hasInventory">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:domain rdf:resource="http://www.semanticweb.org/ecommerce/ontology#Product"/>
+    <rdfs:range rdf:resource="http://www.semanticweb.org/ecommerce/ontology#Inventory"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/ecommerce/ontology#priceAmount">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:domain rdf:resource="http://www.semanticweb.org/ecommerce/ontology#Price"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#decimal"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/ecommerce/ontology#hasCategory">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:domain rdf:resource="http://www.semanticweb.org/ecommerce/ontology#Product"/>
+    <rdfs:range rdf:resource="http://www.semanticweb.org/ecommerce/ontology#Category"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/ecommerce/ontology#recommendedWith">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:domain rdf:resource="http://www.semanticweb.org/ecommerce/ontology#Product"/>
+    <rdfs:range rdf:resource="http://www.semanticweb.org/ecommerce/ontology#Product"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/ecommerce/ontology#weight">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:domain rdf:resource="http://www.semanticweb.org/ecommerce/ontology#Product"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#decimal"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/ecommerce/ontology#hasPrice">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:domain rdf:resource="http://www.semanticweb.org/ecommerce/ontology#Product"/>
+    <rdfs:range rdf:resource="http://www.semanticweb.org/ecommerce/ontology#Price"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/ecommerce/ontology#Laptop_X1">
+    <rdf:type rdf:resource="http://www.semanticweb.org/ecommerce/ontology#Product"/>
+    <eco:productName>Laptop X1</eco:productName>
+    <eco:hasCategory rdf:resource="http://www.semanticweb.org/ecommerce/ontology#ElectronicsCategory"/>
+    <eco:productDescription>High-performance laptop</eco:productDescription>
+    <eco:recommendedWith rdf:resource="http://www.semanticweb.org/ecommerce/ontology#Phone_P1"/>
+    <eco:hasInventory rdf:resource="http://www.semanticweb.org/ecommerce/ontology#Laptop_X1_Inventory"/>
+    <eco:hasPrice rdf:resource="http://www.semanticweb.org/ecommerce/ontology#Laptop_X1_Price"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/ecommerce/ontology#currency">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:domain rdf:resource="http://www.semanticweb.org/ecommerce/ontology#Price"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/ecommerce/ontology#Phone_P1">
+    <rdf:type rdf:resource="http://www.semanticweb.org/ecommerce/ontology#Product"/>
+    <eco:productName>Phone P1</eco:productName>
+    <eco:hasCategory rdf:resource="http://www.semanticweb.org/ecommerce/ontology#ElectronicsCategory"/>
+    <eco:productDescription>Smartphone with 5G</eco:productDescription>
+    <eco:recommendedWith rdf:resource="http://www.semanticweb.org/ecommerce/ontology#Laptop_X1"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/ecommerce/ontology#Laptop_X1_Price">
+    <rdf:type rdf:resource="http://www.semanticweb.org/ecommerce/ontology#Price"/>
+    <eco:priceAmount rdf:datatype="http://www.w3.org/2001/XMLSchema#double">999.99</eco:priceAmount>
+    <eco:currency>USD</eco:currency>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/ecommerce/ontology#productDescription">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:domain rdf:resource="http://www.semanticweb.org/ecommerce/ontology#Product"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/ecommerce/ontology#ClothingCategory">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/ecommerce/ontology#Category"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/ecommerce/ontology#Recommendation">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/ecommerce/ontology#productName">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:domain rdf:resource="http://www.semanticweb.org/ecommerce/ontology#Product"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/ecommerce/ontology#sku">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:domain rdf:resource="http://www.semanticweb.org/ecommerce/ontology#Product"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/ecommerce/ontology#stockLevel">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:domain rdf:resource="http://www.semanticweb.org/ecommerce/ontology#Inventory"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#integer"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/ecommerce/ontology#Laptop_X1_Inventory">
+    <rdf:type rdf:resource="http://www.semanticweb.org/ecommerce/ontology#Inventory"/>
+    <eco:stockLevel rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">5</eco:stockLevel>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/ecommerce/ontology#Product">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/ecommerce/ontology#TShirt_Classic">
+    <rdf:type rdf:resource="http://www.semanticweb.org/ecommerce/ontology#Product"/>
+    <eco:productName>Classic T-Shirt</eco:productName>
+    <eco:hasCategory rdf:resource="http://www.semanticweb.org/ecommerce/ontology#ClothingCategory"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/ecommerce/ontology#ElectronicsCategory">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/ecommerce/ontology#Category"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/ecommerce/ontology#relatedProduct">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:domain rdf:resource="http://www.semanticweb.org/ecommerce/ontology#Product"/>
+    <rdfs:range rdf:resource="http://www.semanticweb.org/ecommerce/ontology#Product"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/ecommerce/ontology#Price">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/ecommerce/ontology#Category">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/ecommerce/ontology#Inventory">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+</rdf:RDF>
